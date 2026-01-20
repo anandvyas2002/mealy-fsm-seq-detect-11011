@@ -1,0 +1,4 @@
+Running: xsim.dir/seq_detect_11011_tb_behav/xsimk.exe -simmode gui -wdb seq_detect_11011_tb_behav.wdb -simrunnum 0 -socket 56489
+Design successfully loaded
+Design Loading Memory Usage: 9816 KB (Peak: 9816 KB)
+Design Loading CPU Usage: 61 ms

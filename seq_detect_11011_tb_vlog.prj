@@ -1,0 +1,10 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../project_4_seq_detect.srcs/sources_1/new/seq_detect_11011.v" \
+"../../../../project_4_seq_detect.srcs/sim_1/new/seq_detect_11011_tb.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
